@@ -73,7 +73,7 @@ openpyxl==3.1.2
 ```
 project_folder/
 │
-├── connect_to_edge.py      # основной файл бота
+├── simbase.py      # основной файл бота
 ├── executors.xlsx          # правила назначения исполнителей
 ├── msedgedriver.exe        # драйвер Edge
 ├── requirements.txt        # зависимости проекта
