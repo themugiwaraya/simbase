@@ -15,4 +15,5 @@ echo.
 python connect_to_edge.py
 
 echo.
+
 pause
