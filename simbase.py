@@ -98,13 +98,13 @@ except Exception as e:
     exit()
 
 # Проверка что мы на Simbase
-if "simbase.khc.kz" not in driver.current_url.lower():
+if "simbase.allgate.kz" not in driver.current_url.lower():
     print("⚠️  Вы не на странице Simbase!")
     print("Переходим на Simbase...")
-    driver.get("https://simbase.khc.kz")
+    driver.get("https://simbase.allgate.kz")
     time.sleep(5)
     
-    if "simbase.khc.kz" not in driver.current_url.lower():
+    if "simbase.allgate.kz" not in driver.current_url.lower():
         print("❌ Не удалось перейти на Simbase")
         print("Войдите вручную и перезапустите бота")
         input("\nНажмите Enter для выхода...")
@@ -1215,8 +1215,8 @@ def test_pipeline_full():
         wait_for_page_load()
         print("URL:", driver.current_url)
         print("Title:", driver.title)
-        if "simbase.khc.kz" not in driver.current_url.lower():
-            raise Exception("Не на simbase.khc.kz")
+        if "simbase.allgate.kz" not in driver.current_url.lower():
+            raise Exception("Не на simbase.allgate.kz")
     run_step("Проверка страницы Simbase", s1)
 
     # STEP 2 — открыть "Мои задачи"

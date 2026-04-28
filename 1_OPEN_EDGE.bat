@@ -17,7 +17,7 @@ echo Opening Edge...
 echo.
 
 REM Open Edge with debugging on port 9222
-start "" "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --remote-debugging-port=9222 "https://simbase.khc.kz"
+start "" "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --remote-debugging-port=9222 "https://simbase.allgate.kz"
 
 echo.
 echo ========================================
